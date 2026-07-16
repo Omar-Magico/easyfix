@@ -1,0 +1,38 @@
+{
+  "name": "easy-fix",
+  "version": "1.0.0",
+  "description": "Arabic RTL mobile repair and accessories showcase with admin management.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "check": "node scripts/check-js.js",
+    "db:migrate": "node scripts/migrate.js",
+    "db:import-json": "node scripts/import-json.js",
+    "migrate:mysql": "node scripts/migrate-json-to-mysql.js",
+    "admin:hash-password": "node scripts/hash-password.js",
+    "uploads:import": "node scripts/import-legacy-uploads.js",
+    "uploads:reorganize:dry-run": "node scripts/reorganize-upload-folders.js --dry-run",
+    "uploads:reorganize": "node scripts/reorganize-upload-folders.js",
+    "deploy:verify": "node scripts/deploy-verify.js",
+    "test": "node --test",
+    "test:mysql": "node --test test/mysql/**/*.test.js",
+    "release:check": "node scripts/release-check.js",
+    "release:build": "node scripts/create-release.js"
+  },
+  "dependencies": {
+    "mysql2": "^3.11.5"
+  },
+  "engines": {
+    "node": "20.x || 22.x"
+  },
+  "keywords": [
+    "ecommerce",
+    "mobile",
+    "accessories",
+    "rtl",
+    "arabic"
+  ],
+  "author": "",
+  "license": "MIT"
+}

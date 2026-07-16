@@ -1,0 +1,292 @@
+{
+  "contactRows": [
+    {
+      "id": "phone1",
+      "label": "رقم 1",
+      "type": "phone",
+      "value": "01005569222",
+      "enabled": true,
+      "placeholder": "01234567891"
+    },
+    {
+      "id": "phone2",
+      "label": "رقم 2",
+      "type": "phone",
+      "value": "01555968678",
+      "enabled": true,
+      "placeholder": "01234567892"
+    },
+    {
+      "id": "phone3",
+      "label": "رقم 3",
+      "type": "phone",
+      "value": "",
+      "enabled": false,
+      "placeholder": "01234567893"
+    },
+    {
+      "id": "complaints",
+      "label": "رقم الشكاوى",
+      "type": "phone",
+      "value": "",
+      "enabled": false,
+      "placeholder": "01000000000"
+    },
+    {
+      "id": "address",
+      "label": "العنوان",
+      "type": "text",
+      "value": "السراج مول ( برج رقم 3 ) الدور الثاني محل رقم 6",
+      "enabled": true,
+      "placeholder": "اكتب عنوان الفرع"
+    },
+    {
+      "id": "mapUrl",
+      "label": "الموقع الجغرافي",
+      "type": "url",
+      "value": "https://www.google.com/maps?q=30.049999,31.367001",
+      "enabled": true,
+      "placeholder": "https://maps.google.com/..."
+    }
+  ],
+  "socialLinks": [
+    {
+      "id": "whatsapp",
+      "platform": "WhatsApp",
+      "url": "https://wa.me/201555968678",
+      "enabled": true
+    },
+    {
+      "id": "gmail",
+      "platform": "Gmail",
+      "url": "easy.fix.mob@gmail.com",
+      "enabled": true
+    },
+    {
+      "id": "facebook",
+      "platform": "Facebook",
+      "url": "https://www.facebook.com/easy.fix25",
+      "enabled": true
+    },
+    {
+      "id": "instagram",
+      "platform": "Instagram",
+      "url": "https://www.instagram.com/easy.fix25?",
+      "enabled": true
+    },
+    {
+      "id": "tiktok",
+      "platform": "TikTok",
+      "url": "https://www.tiktok.com/@easy.fix2",
+      "enabled": true
+    }
+  ],
+  "workingHours": [
+    {
+      "day": 0,
+      "label": "الأحد",
+      "opensAt": "11:00",
+      "closesAt": "23:00"
+    },
+    {
+      "day": 1,
+      "label": "الإثنين",
+      "opensAt": "11:00",
+      "closesAt": "23:30"
+    },
+    {
+      "day": 2,
+      "label": "الثلاثاء",
+      "opensAt": "11:00",
+      "closesAt": "23:00"
+    },
+    {
+      "day": 3,
+      "label": "الأربعاء",
+      "opensAt": "10:00",
+      "closesAt": "22:00"
+    },
+    {
+      "day": 4,
+      "label": "الخميس",
+      "opensAt": "10:00",
+      "closesAt": "22:00"
+    },
+    {
+      "day": 5,
+      "label": "الجمعة",
+      "opensAt": "14:00",
+      "closesAt": "22:00"
+    },
+    {
+      "day": 6,
+      "label": "السبت",
+      "opensAt": "11:00",
+      "closesAt": "23:00"
+    }
+  ],
+  "branchStatus": {
+    "mode": "auto",
+    "manualStatus": "open"
+  },
+  "repairServices": [
+    {
+      "id": "software",
+      "label": "صيانة سوفت وير",
+      "enabled": true,
+      "order": 1
+    },
+    {
+      "id": "service-mrfkehiw",
+      "label": "صيانة هارد وير",
+      "enabled": true,
+      "order": 2
+    },
+    {
+      "id": "service-mrfke35u",
+      "label": "صيانة معالج",
+      "enabled": true,
+      "order": 3
+    },
+    {
+      "id": "charge-port",
+      "label": "تغيير سوكت شحن",
+      "enabled": true,
+      "order": 4
+    },
+    {
+      "id": "battery-replacement",
+      "label": "تغيير بطارية",
+      "enabled": true,
+      "order": 5
+    },
+    {
+      "id": "screen-replacement",
+      "label": "تغيير شاشة",
+      "enabled": true,
+      "order": 6
+    },
+    {
+      "id": "audio-mic",
+      "label": "صيانة سماعات",
+      "enabled": true,
+      "order": 7
+    },
+    {
+      "id": "diagnostics",
+      "label": "صيانة مايك",
+      "enabled": true,
+      "order": 8
+    }
+  ],
+  "repairBrands": [
+    {
+      "id": "apple",
+      "enabled": true
+    },
+    {
+      "id": "samsung",
+      "enabled": true
+    },
+    {
+      "id": "xiaomi",
+      "enabled": true
+    },
+    {
+      "id": "oppo",
+      "enabled": true
+    },
+    {
+      "id": "realme",
+      "enabled": true
+    },
+    {
+      "id": "honor",
+      "enabled": true
+    },
+    {
+      "id": "vivo",
+      "enabled": true
+    },
+    {
+      "id": "huawei",
+      "enabled": true
+    },
+    {
+      "id": "others",
+      "enabled": false
+    }
+  ],
+  "repairParts": [
+    {
+      "id": "screens",
+      "label": "شاشات",
+      "price": "",
+      "availability": "available",
+      "notes": "حسب الموديل",
+      "enabled": true
+    },
+    {
+      "id": "backs",
+      "label": "باغات",
+      "price": "",
+      "availability": "available",
+      "notes": "حسب اللون والموديل",
+      "enabled": true
+    },
+    {
+      "id": "batteries",
+      "label": "بطاريات",
+      "price": "",
+      "availability": "available",
+      "notes": "حسب الموديل",
+      "enabled": true
+    },
+    {
+      "id": "touch",
+      "label": "تاتش",
+      "price": "",
+      "availability": "available",
+      "notes": "حسب الموديل",
+      "enabled": true
+    },
+    {
+      "id": "charge-ports",
+      "label": "سوكت شحن",
+      "price": "",
+      "availability": "available",
+      "notes": "حسب نوع المدخل",
+      "enabled": true
+    },
+    {
+      "id": "charge-flex",
+      "label": "فلاتة شحن",
+      "price": "",
+      "availability": "available",
+      "notes": "حسب الموديل",
+      "enabled": true
+    }
+  ],
+  "catalogOrder": {
+    "brandIds": [
+      "samsung",
+      "apple",
+      "xiaomi",
+      "oppo",
+      "realme",
+      "honor",
+      "vivo",
+      "huawei",
+      "others"
+    ],
+    "categoryIds": [
+      "chargers",
+      "audio",
+      "powerbanks",
+      "watches",
+      "cases",
+      "screen"
+    ]
+  },
+  "updatedAt": "2026-07-15T06:33:47.056Z"
+}

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="260" viewBox="0 0 920 260" role="img" aria-labelledby="title desc">
+  <title id="title">Easy-Fix logo</title>
+  <desc id="desc">Easy-Fix mobile repair logo in cyan and purple.</desc>
+  <defs>
+    <linearGradient id="purple" x1="86" y1="40" x2="210" y2="206" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#9463f0"/>
+      <stop offset="1" stop-color="#56389b"/>
+    </linearGradient>
+    <linearGradient id="cyan" x1="242" y1="74" x2="712" y2="198" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#12b8e6"/>
+      <stop offset="1" stop-color="#0092ca"/>
+    </linearGradient>
+  </defs>
+  <rect width="920" height="260" fill="none"/>
+  <g transform="translate(54 34)">
+    <rect x="46" y="14" width="128" height="178" rx="12" fill="url(#purple)"/>
+    <rect x="66" y="34" width="88" height="138" rx="5" fill="#fff" opacity=".96"/>
+    <rect x="82" y="48" width="56" height="6" rx="3" fill="#56389b"/>
+    <rect x="78" y="64" width="64" height="92" rx="3" fill="none" stroke="#56389b" stroke-width="7"/>
+    <path d="M0 76h132c23 0 42 19 42 42s-19 42-42 42H0z" fill="url(#purple)"/>
+    <path d="M30 101h76M30 133h76" fill="none" stroke="#fff" stroke-width="15" stroke-linecap="square"/>
+  </g>
+  <g transform="translate(234 46)">
+    <text x="0" y="126" font-family="Segoe UI, Arial, sans-serif" font-size="124" font-weight="900" fill="url(#cyan)">Easy</text>
+    <text x="337" y="126" font-family="Segoe UI, Arial, sans-serif" font-size="124" font-weight="900" fill="url(#cyan)">Fix</text>
+    <rect x="323" y="84" width="38" height="16" rx="8" fill="#fff"/>
+    <path d="M606 6h18l-5 19v125h-8V25z" fill="#56389b"/>
+    <rect x="594" y="132" width="40" height="24" rx="5" fill="#56389b"/>
+    <path d="M353 116c-18-1-33-11-41-27" fill="none" stroke="#fff" stroke-width="18" stroke-linecap="round"/>
+    <path d="M353 116c-18-1-33-11-41-27" fill="none" stroke="#56389b" stroke-width="8" stroke-linecap="round"/>
+  </g>
+  <text x="270" y="206" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700" fill="#7250c8">Mobile Repair</text>
+  <text x="604" y="206" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#7250c8">easy fix easy solution</text>
+</svg>

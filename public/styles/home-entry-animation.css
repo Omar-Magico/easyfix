@@ -1,0 +1,107 @@
+html.entry-animation-ready body:not(.admin-route) [data-entry-animation] {
+  will-change: opacity, transform;
+}
+
+html.entry-animation-ready body:not(.admin-route) [data-entry-animation="header"] {
+  opacity: 0;
+  transform: translateY(-15px);
+}
+
+html.entry-animation-ready body:not(.admin-route) [data-entry-animation="hero-content"] {
+  opacity: 0;
+  transform: translateY(35px);
+}
+
+html.entry-animation-ready body:not(.admin-route) [data-entry-animation="hero-image"] {
+  opacity: 0;
+  transform: translateY(90px) scale(0.98);
+  transform-origin: center bottom;
+}
+
+html.entry-animation-ready body:not(.admin-route) [data-entry-animation="hero-actions"] {
+  opacity: 0;
+  transform: translateY(25px);
+}
+
+html.entry-animation-ready body:not(.admin-route) [data-entry-animation="social-card"] {
+  opacity: 0;
+  transform: translateY(55px);
+}
+
+html.entry-animation-ready.entry-animation-playing body:not(.admin-route) [data-entry-animation="header"] {
+  animation: easyfixHeaderRise 500ms ease-out 0ms both;
+}
+
+html.entry-animation-ready.entry-animation-playing body:not(.admin-route) [data-entry-animation="hero-content"] {
+  animation: easyfixSoftRise 700ms cubic-bezier(0.22, 1, 0.36, 1) 180ms both;
+}
+
+html.entry-animation-ready.entry-animation-playing body:not(.admin-route) [data-entry-animation="hero-image"] {
+  animation: easyfixHeroImageRise 850ms cubic-bezier(0.22, 1, 0.36, 1) 240ms both;
+}
+
+html.entry-animation-ready.entry-animation-playing body:not(.admin-route) [data-entry-animation="hero-actions"] {
+  animation: easyfixSoftRise 550ms cubic-bezier(0.22, 1, 0.36, 1) 560ms both;
+}
+
+html.entry-animation-ready.entry-animation-playing body:not(.admin-route) [data-entry-animation="social-card"] {
+  animation: easyfixSocialRise 650ms cubic-bezier(0.22, 1, 0.36, 1) var(--entry-delay, 900ms) both;
+}
+
+@keyframes easyfixHeaderRise {
+  from {
+    opacity: 0;
+    transform: translateY(-15px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes easyfixSoftRise {
+  from {
+    opacity: 0;
+    transform: translateY(35px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes easyfixHeroImageRise {
+  from {
+    opacity: 0;
+    transform: translateY(90px) scale(0.98);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes easyfixSocialRise {
+  from {
+    opacity: 0;
+    transform: translateY(55px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html.entry-animation-ready body:not(.admin-route) [data-entry-animation],
+  html.entry-animation-ready.entry-animation-playing body:not(.admin-route) [data-entry-animation] {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+    will-change: auto;
+  }
+}

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-label="Power bank">
+  <defs>
+    <linearGradient id="body" x1="34" y1="26" x2="118" y2="142" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#556151"/>
+      <stop offset=".58" stop-color="#303a32"/>
+      <stop offset="1" stop-color="#1b241f"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="57" y1="34" x2="139" y2="112" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#7d8978" stop-opacity=".65"/>
+      <stop offset="1" stop-color="#0f1713" stop-opacity=".75"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="10" stdDeviation="8" flood-color="#0f172a" flood-opacity=".22"/>
+    </filter>
+  </defs>
+  <rect width="160" height="160" rx="24" fill="#f8fafc"/>
+  <g filter="url(#shadow)">
+    <path d="M28 75 105 33c7-4 16 1 18 9l17 63c2 8-2 16-10 18l-74 18c-8 2-16-3-18-11L21 91c-2-6 1-13 7-16Z" fill="url(#body)"/>
+    <path d="m105 33 21 8c4 2 7 5 8 10l15 56c1 5-1 10-6 12l-13 5c8-3 12-11 10-19l-17-63c-2-8-11-13-18-9Z" fill="url(#edge)"/>
+    <path d="m37 84 76-39" fill="none" stroke="#849080" stroke-width="2" stroke-linecap="round" opacity=".45"/>
+    <path d="m50 124 75-18" fill="none" stroke="#0c120f" stroke-width="2" stroke-linecap="round" opacity=".35"/>
+    <g transform="translate(36 95) rotate(-14)">
+      <rect x="0" y="0" width="48" height="17" rx="5" fill="#121a16"/>
+      <rect x="7" y="5" width="11" height="7" rx="1.5" fill="#2c7be5"/>
+      <rect x="23" y="5" width="11" height="7" rx="1.5" fill="#2c7be5"/>
+      <rect x="38" y="4" width="7" height="9" rx="2" fill="#e5e7eb"/>
+    </g>
+    <path d="M92 82h10l-12 22 3-16H83l11-22Z" fill="#cbd5c7" opacity=".42"/>
+  </g>
+</svg>
